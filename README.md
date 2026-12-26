@@ -11,12 +11,12 @@ Solo game developer based in Morocco. I build indie games, gameplay systems, and
 ## Featured projects
 
 - [As A Kid](https://github.com/Yassir-Essabbahy/as-a-kid-ep1-unity): Moroccan psychological horror game, made in Unity.
-- [Unholy Fog](https://github.com/Yassir-Essabbahy/UnholyFog_UE5.9): Retro horror survival prototype in Unreal Engine 5.9.
+- [Unholy Fog](https://github.com/Yassir-Essabbahy/unholy-fog-game-prototype): Retro horror survival prototype in Unreal Engine 5.9.
 - [Report Protocol](https://github.com/Yassir-Essabbahy/Report-Protocol-Game): CCTV anomaly-detection horror game.
-- [Unity Gameplay Toolkit](https://github.com/Yassir-Essabbahy/Unity_Car_Controller): Vehicle control, environmental interaction, Arabic text and visual effects.
+- [Unity Gameplay Toolkit](https://github.com/Yassir-Essabbahy/unity-gameplay-toolkit): Vehicle control, environmental interaction, Arabic text and visual effects.
 - [Haraf Forge](https://github.com/Yassir-Essabbahy/Harf_RTL): Browser-based Arabic and RTL text testing toolkit.
-- [BTP AI](https://github.com/Yassir-Essabbahy/AI-System-for-Construction-Data-BTP-Project): Construction document search and RAG assistant.
-- [Mars Outpost: Last Shift](https://github.com/Yassir-Essabbahy/NasaAppChallenge): Mars habitat simulation for NASA Space Apps Challenge 2026.
+- [BTP AI](https://github.com/Yassir-Essabbahy/btp-rag-web-app): Construction document search and RAG assistant.
+- [Mars Outpost: Last Shift](https://github.com/Yassir-Essabbahy/mars-outpost-last-shift-game): Mars habitat simulation for NASA Space Apps Challenge 2026.
 
 ## Tools & skills
 
